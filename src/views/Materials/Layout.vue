@@ -2,12 +2,18 @@
   <div class="layout-container flex">
     <!-- 选择具体的业务组件 -->
     <div class="left flex wrap space-between">
-      <slot />
+      <slot name="left">
+        <slot />
+      </slot>
     </div>
     <!-- 显示对应的业务组件 -->
-    <div class="center">显示对应的业务组件</div>
+    <div class="center">
+      <slot name="center">显示对应的业务组件</slot>
+    </div>
     <!-- 编辑面板 -->
-    <div class="right">编辑面板</div>
+    <div class="right">
+      <slot name="right">编辑面板</slot>
+    </div>
   </div>
 </template>
 

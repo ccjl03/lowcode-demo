@@ -1,10 +1,23 @@
 <template>
   <Layout>
-    <Router-link class="link-item mb-15" to="./select-group/single">单选题</Router-link>
-    <Router-link class="link-item mb-15" to="./select-group/multiple">多选题</Router-link>
-    <Router-link class="link-item mb-15" to="./select-group/dropdown">下拉选择</Router-link>
-    <Router-link class="link-item mb-15" to="./select-group/image-single">图片单选题</Router-link>
-    <Router-link class="link-item mb-15" to="./select-group/image-multiple">图片多选题</Router-link>
+    <template #left>
+      <RouterLink class="link-item mb-15" :to="{ name: 'select-group-single' }">单选题</RouterLink>
+      <RouterLink class="link-item mb-15" :to="{ name: 'select-group-multiple' }"
+        >多选题</RouterLink
+      >
+      <RouterLink class="link-item mb-15" :to="{ name: 'select-group-dropdown' }"
+        >下拉选择</RouterLink
+      >
+      <RouterLink class="link-item mb-15" :to="{ name: 'select-group-image-single' }"
+        >图片单选题</RouterLink
+      >
+      <RouterLink class="link-item mb-15" :to="{ name: 'select-group-image-multiple' }"
+        >图片多选题</RouterLink
+      >
+    </template>
+    <template #center>
+      <RouterView />
+    </template>
   </Layout>
 </template>
 

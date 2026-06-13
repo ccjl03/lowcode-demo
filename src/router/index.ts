@@ -23,6 +23,34 @@ const router = createRouter({
           path: 'select-group',
           name: 'select-group',
           component: () => import('@/views/Materials/SelectGroupView.vue'),
+          redirect: { name: 'select-group-single' },
+          children: [
+            {
+              path: 'single',
+              name: 'select-group-single',
+              component: () => import('@/components/SelectComs/SingleSelect.vue'),
+            },
+            {
+              path: 'multiple',
+              name: 'select-group-multiple',
+              component: () => import('@/components/SelectComs/MultiSelect.vue'),
+            },
+            {
+              path: 'dropdown',
+              name: 'select-group-dropdown',
+              component: () => import('@/components/SelectComs/OptionSelect.vue'),
+            },
+            {
+              path: 'image-single',
+              name: 'select-group-image-single',
+              component: () => import('@/components/SelectComs/SinglePicSelect.vue'),
+            },
+            {
+              path: 'image-multiple',
+              name: 'select-group-image-multiple',
+              component: () => import('@/components/SelectComs/MultiPicSelect.vue'),
+            },
+          ],
         },
         {
           path: 'input-group',
