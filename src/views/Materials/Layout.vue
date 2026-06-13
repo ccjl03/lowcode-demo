@@ -8,7 +8,13 @@
     </div>
     <!-- 显示对应的业务组件 -->
     <div class="center">
-      <slot name="center">显示对应的业务组件</slot>
+      <RouterView v-slot="{ Component }">
+        <component
+          :is="Component"
+          :status="materialStore.coms[materialStore.currentMaterialCom].status"
+          :serialNum="1"
+        />
+      </RouterView>
     </div>
     <!-- 编辑面板 -->
     <div class="right">
@@ -17,7 +23,11 @@
   </div>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { useMaterialStore } from '@/stores/useMaterial'
+
+const materialStore = useMaterialStore()
+</script>
 
 <style scoped lang="scss">
 .layout-container {

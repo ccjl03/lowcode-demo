@@ -15,9 +15,6 @@
         >图片多选题</RouterLink
       >
     </template>
-    <template #center>
-      <RouterView />
-    </template>
   </Layout>
 </template>
 
