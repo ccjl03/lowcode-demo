@@ -24,9 +24,10 @@ export default defineConfigWithVueTs(
 
   skipFormatting,
   {
-    files: ['**/*.vue'],
+    files: ['**/*.{vue,ts,mts,tsx}'],
     rules: {
       'vue/multi-word-component-names': 'off',
+      'vue/no-reserved-component-names': 'off',
     },
   },
 )
