@@ -1,11 +1,9 @@
-<script setup lang="ts"></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <div class="container">
+    <h1 class="font-weight-100 text-center">低代码平台</h1>
+  </div>
 </template>
 
-<style scoped></style>
+<script setup lang="ts"></script>
+
+<style lang="scss" scoped></style>

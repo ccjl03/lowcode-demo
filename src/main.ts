@@ -4,6 +4,9 @@ import { createPinia } from 'pinia'
 import App from './App.vue'
 import router from './router'
 
+// 引入样式
+import './assets/css/main.scss'
+
 const app = createApp(App)
 
 app.use(createPinia())
