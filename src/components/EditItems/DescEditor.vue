@@ -1,7 +1,28 @@
 <template>
-  <div></div>
+  <div key="id">
+    <div class="mb-10">描述内容</div>
+    <el-input placeholder="请输入题目描述" v-model="text" @update:modelValue="inputHandle" />
+  </div>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { ref, inject } from 'vue'
+import type { vueComType } from '@/types'
+const props = defineProps<{
+  status: string
+  isShow: boolean
+  configKey: string
+  editCom: vueComType
+  id: string
+}>()
 
-<style lang="scss" scoped></style>
+const text = ref(props.status)
+const updateStatus = inject('updateStatus') as (
+  configKey: string,
+  payload?: number | string | boolean | object,
+) => void
+
+function inputHandle(newVal: string) {
+  updateStatus(props.configKey, newVal)
+}
+</script>

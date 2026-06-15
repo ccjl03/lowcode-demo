@@ -7,7 +7,7 @@
     <Header v-bind="headerProps" />
     <div class="radio-group">
       <el-radio-group>
-        <el-radio v-for="(item, index) in computedOptions" :value="item" :key="index">{{
+        <el-radio v-for="(item, key) in computedOptions" :value="item" :key="key">{{
           item
         }}</el-radio>
       </el-radio-group>
